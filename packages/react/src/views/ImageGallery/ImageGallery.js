@@ -101,13 +101,17 @@ const ImageGallery = ({ currentFileId, setShowGallery }) => {
               initialSlide={currentFileIndex}
               injectStyles={[styles.swiperInject]}
             >
-              {files.map(({ _id, url }) => (
-                <SwiperSlide key={_id}>
-                  <Box css={styles.imageContainer}>
-                    <img src={url} css={styles.image} />
-                  </Box>
-                </SwiperSlide>
-              ))}
+              {files.map(({ _id, url }) => {
+                const host = RCInstance.getHost().replace(/\/$/, '');
+                const fullUrl = url ? `${host}${url}` : '';
+                return (
+                  <SwiperSlide key={_id}>
+                    <Box css={styles.imageContainer}>
+                      <img src={fullUrl} css={styles.image} />
+                    </Box>
+                  </SwiperSlide>
+                );
+              })}
             </Swiper>
             )
           </Box>

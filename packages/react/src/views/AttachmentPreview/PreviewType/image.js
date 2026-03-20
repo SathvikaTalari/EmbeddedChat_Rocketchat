@@ -8,10 +8,14 @@ function PreviewImage({ previewURL }) {
     <Box>
       <img
         src={previewURL}
+        alt="Preview"
         style={{
           maxWidth: '90%',
           objectFit: 'contain',
           borderRadius: theme.radius,
+        }}
+        onError={(e) => {
+          console.error('[v0] Failed to load image preview:', e);
         }}
       />
     </Box>
