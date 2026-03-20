@@ -38,6 +38,7 @@ const ChatLayout = () => {
             <ChatBody />
             <ChatInput />
             <div id="emoji-popup" />
+            <div id="file-upload-modal" />
           </Box>
         </Panel>
         <PanelResizeHandle

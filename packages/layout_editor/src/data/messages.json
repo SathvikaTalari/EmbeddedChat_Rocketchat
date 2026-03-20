@@ -1,5 +1,73 @@
 [
     {
+        "_id": "file-2024-01",
+        "rid": "GENERAL",
+        "msg": "Check out this screenshot from the demo!",
+        "ts": "2024-01-26T12:01:00.000Z",
+        "u": {
+            "_id": "c9bAtEYzGoTHvtxws",
+            "username": "spiral_memory",
+            "name": "Zishan Ahmad"
+        },
+        "_updatedAt": "2024-01-26T12:01:00.000Z",
+        "urls": [],
+        "mentions": [],
+        "channels": [],
+        "attachments": [
+            {
+                "name": "Screenshot 2026-01-26.png",
+                "type": "image/png",
+                "size": 1314900,
+                "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+P+/HgAFhAJ/wlseKgAAAABJRU5ErkJggg=="
+            }
+        ],
+        "md": [
+            {
+                "type": "PARAGRAPH",
+                "value": [
+                    {
+                        "type": "PLAIN_TEXT",
+                        "value": "Check out this screenshot from the demo!"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "_id": "file-2024-02",
+        "rid": "GENERAL",
+        "msg": "Here's another screenshot showing the full interface",
+        "ts": "2024-01-25T12:01:00.000Z",
+        "u": {
+            "_id": "c9bAtEYzGoTHvtxws",
+            "username": "spiral_memory",
+            "name": "Zishan Ahmad"
+        },
+        "_updatedAt": "2024-01-25T12:01:00.000Z",
+        "urls": [],
+        "mentions": [],
+        "channels": [],
+        "attachments": [
+            {
+                "name": "Screenshot 2026-01-25.png",
+                "type": "image/png",
+                "size": 67220,
+                "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+P+/HgAFhAJ/wlseKgAAAABJRU5ErkJggg=="
+            }
+        ],
+        "md": [
+            {
+                "type": "PARAGRAPH",
+                "value": [
+                    {
+                        "type": "PLAIN_TEXT",
+                        "value": "Here's another screenshot showing the full interface"
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "_id": "wz5cNwELaK6MnZWkN",
         "rid": "GENERAL",
         "msg": "That's great to hear! It's exciting that we can now customize the EmbeddedChat design using this layout editor !",

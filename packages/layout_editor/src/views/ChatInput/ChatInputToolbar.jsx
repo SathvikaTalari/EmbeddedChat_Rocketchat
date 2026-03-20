@@ -17,7 +17,7 @@ import {
 import { sortableKeyboardCoordinates, arrayMove } from '@dnd-kit/sortable';
 import { createPortal } from 'react-dom';
 
-const ChatInputToolbar = () => {
+const ChatInputToolbar = ({ onFileUploadClick, uploadedFile }) => {
   const styles = getChatInputToolbarStyles(useTheme());
   const { surfaceItems, setSurfaceItems, formatters, setFormatters } =
     useChatInputItemsStore((state) => ({
@@ -65,7 +65,7 @@ const ChatInputToolbar = () => {
       file: {
         label: 'Upload File',
         id: 'file',
-        onClick: () => {},
+        onClick: onFileUploadClick,
         iconName: 'attachment',
         visible: true,
       },      
@@ -79,7 +79,7 @@ const ChatInputToolbar = () => {
         visible: true,
       },
     };
-  }, []);
+  }, [onFileUploadClick]);
 
   const sensors = useSensors(
     useSensor(PointerSensor, {

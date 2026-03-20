@@ -7,16 +7,17 @@ export const getMessageStyles = ({ theme, mode }) => {
       display: flex;
       flex-direction: row;
       align-items: flex-start;
-      padding-top: 0.5rem;
-      padding-bottom: 0.25rem;
+      padding-top: 0.75rem;
+      padding-bottom: 0.5rem;
       padding-left: 2.25rem;
       padding-right: 2.25rem;
       color: ${theme.colors.foreground};
+      transition: background-color 0.15s ease;
 
       &:hover {
         background-color: ${mode === 'light'
-          ? darken(theme.colors.background, 0.03)
-          : lighten(theme.colors.background, 1)};
+          ? darken(theme.colors.background, 0.04)
+          : lighten(theme.colors.background, 1.5)};
       }
     `,
     messageEditing: css`

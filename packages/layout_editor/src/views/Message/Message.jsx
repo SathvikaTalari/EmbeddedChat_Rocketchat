@@ -12,6 +12,7 @@ import MessageBodyContainer from './MessageBodyContainer';
 import { getMessageStyles } from './Message.styles';
 import useBubbleStyles from './BubbleVariant/useBubbleStyles';
 import useLayoutStore from '../../store/layoutStore';
+import AttachmentPreview from '../../components/AttachmentPreview/AttachmentPreview';
 
 const Message = ({
   message,
@@ -70,6 +71,18 @@ const Message = ({
                   <></>
                 )}
               </MessageBody>
+
+              {message.attachments && message.attachments.length > 0 && (
+                <div style={{ marginTop: '0.5rem' }}>
+                  {message.attachments.map((attachment, index) => (
+                    <AttachmentPreview
+                      key={index}
+                      attachment={attachment}
+                      sequential={sequential}
+                    />
+                  ))}
+                </div>
+              )}
             </>
           ) : null}
         </MessageBodyContainer>

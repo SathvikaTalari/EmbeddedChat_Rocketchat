@@ -4,19 +4,30 @@ import { darken, lighten } from '@embeddedchat/ui-elements';
 export const getChatInputStyles = ({ theme }) => {
   const styles = {
     inputWithFormattingBox: css`
-      border: 1px solid ${theme.colors.border};
+      border: 1.5px solid ${theme.colors.border};
       border-radius: ${theme.radius};
-      margin: 0.5rem 2rem 1rem 2rem;
+      margin: 0.75rem 1.5rem 1rem 1.5rem;
+      background-color: ${theme.colors.secondary};
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      transition: all 0.2s ease;
+
+      &:hover {
+        border-color: ${lighten(theme.colors.border, 0.2)};
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+      }
+
       &.focused {
-        border: ${`1.5px solid ${theme.colors.ring}`};
+        border: 1.5px solid ${theme.colors.primary};
+        box-shadow: 0 4px 16px ${theme.colors.primary}30;
       }
     `,
 
     inputBox: css`
       display: flex;
-      align-items: center;
+      align-items: flex-end;
       flex-direction: row;
-      padding: 0.5rem;
+      padding: 0.75rem;
+      gap: 0.5rem;
     `,
 
     textInput: css`
@@ -29,6 +40,10 @@ export const getChatInputStyles = ({ theme }) => {
       border: none;
       outline: none;
       font-size: 14px;
+      background: transparent;
+      color: ${theme.colors.foreground};
+      max-height: 120px;
+      font-family: inherit;
 
       &:focus {
         border: none;
@@ -37,10 +52,12 @@ export const getChatInputStyles = ({ theme }) => {
 
       &:disabled {
         cursor: not-allowed;
+        opacity: 0.5;
       }
 
       &::placeholder {
-        padding-left: 5px;
+        color: ${theme.colors.accentForeground};
+        opacity: 0.6;
       }
     `,
   };
